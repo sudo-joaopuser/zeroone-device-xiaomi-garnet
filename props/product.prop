@@ -16,3 +16,5 @@ bluetooth.profile.hid.host.enabled=true
 bluetooth.profile.map.server.enabled=true
 bluetooth.profile.opp.enabled=true
 bluetooth.profile.pbap.server.enabled=true
+
+ro.zeroone.block_play_gcam=true
