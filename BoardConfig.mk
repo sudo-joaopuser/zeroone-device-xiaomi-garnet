@@ -227,7 +227,6 @@ include device/lineage/sepolicy/libion/sepolicy.mk
 # Must stay above SEPolicy.mk, which picks the sm8750 policy the 6.6 HALs need
 TARGET_KERNEL_VERSION := 6.6
 
-include device/lineage/sepolicy/libperfmgr/sepolicy.mk
 include device/qcom/sepolicy_vndr/SEPolicy.mk
 
 # sm8750 only adds its HIDL compat policy on taro. The 5.10 Xiaomi blobs still
