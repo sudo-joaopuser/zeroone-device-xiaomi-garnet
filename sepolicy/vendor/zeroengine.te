@@ -1,0 +1,13 @@
+# ZeroEngine (system_app) on garnet: the nodes only this device has. ZeroEngine's own
+# sepolicy covers the platform and Qualcomm ones. No KProfiles on this kernel.
+
+# Touch game mode and tuning: /dev/xiaomi-touch
+allow system_app touchfeature_device:chr_file rw_file_perms;
+
+# Thermal scenario per app (thermal_message/sconfig, labeled in file_contexts)
+allow system_app vendor_sysfs_thermal_sconfig:file rw_file_perms;
+
+# Battery details from the fuel gauge
+allow system_app vendor_sysfs_battery_supply:dir r_dir_perms;
+allow system_app vendor_sysfs_battery_supply:file r_file_perms;
+allow system_app vendor_sysfs_battery_supply:lnk_file r_file_perms;

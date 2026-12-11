@@ -26,15 +26,6 @@
     <string name="tile_off">Desativado</string>
 
     <!-- Thermal profiles -->
-    <string name="thermal_title">Perfis térmicos</string>
-    <string name="thermal_summary">Ajuste os perfis térmicos por app para um desempenho ideal</string>
-    <string name="thermal_default">Sem otimização</string>
-    <string name="thermal_benchmark">Desempenho</string>
-    <string name="thermal_browser">Navegador</string>
-    <string name="thermal_camera">Câmera</string>
-    <string name="thermal_dialer">Telefone</string>
-    <string name="thermal_gaming">Jogos</string>
-    <string name="thermal_streaming">Streaming</string>
 
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Limpar alto-falante</string>
@@ -160,15 +151,5 @@
 
     <string name="others_group_title">Outros</string>
 
-    <string name="thermal_default_desc">Comportamento padrão do sistema, sem ajuste térmico por app.</string>
-    <string name="thermal_benchmark_desc">Desempenho máximo com limites térmicos relaxados. O aparelho pode esquentar.</string>
-    <string name="thermal_browser_desc">Ajuste equilibrado para navegar na web e ler.</string>
-    <string name="thermal_camera_desc">Ajustado para tirar fotos e gravar vídeos.</string>
-    <string name="thermal_dialer_desc">Ajuste leve para chamadas de voz, com pouco calor e consumo.</string>
-    <string name="thermal_gaming_desc">Desempenho sustentado para jogos, permitindo temperaturas maiores.</string>
-    <string name="thermal_streaming_desc">Ajuste equilibrado para sessões longas de streaming de vídeo e música.</string>
-    <string name="thermal_search_hint">Pesquisar apps</string>
-    <string name="thermal_search_hint_short">Pesquisar\u2026</string>
-    <string name="thermal_profile_footer">O perfil selecionado é aplicado automaticamente enquanto o app está em uso.</string>
 
 </resources>

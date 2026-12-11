@@ -26,15 +26,6 @@
     <string name="tile_off">Dezactivat</string>
 
     <!-- Thermal profiles -->
-    <string name="thermal_title">Profiluri termice</string>
-    <string name="thermal_summary">Ajustați profilurile termice per aplicație pentru performanță optimă</string>
-    <string name="thermal_default">Fără optimizare</string>
-    <string name="thermal_benchmark">Performanță</string>
-    <string name="thermal_browser">Browser</string>
-    <string name="thermal_camera">Cameră</string>
-    <string name="thermal_dialer">Telefon</string>
-    <string name="thermal_gaming">Jocuri</string>
-    <string name="thermal_streaming">Streaming</string>
 
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Curăță difuzorul</string>
@@ -160,15 +151,5 @@
 
     <string name="others_group_title">Altele</string>
 
-    <string name="thermal_default_desc">Comportamentul implicit al sistemului, fără reglare termică per aplicație.</string>
-    <string name="thermal_benchmark_desc">Performanță maximă cu limite termice relaxate. Dispozitivul se poate încălzi.</string>
-    <string name="thermal_browser_desc">Reglare echilibrată pentru navigare web și citit.</string>
-    <string name="thermal_camera_desc">Reglat pentru fotografiere și înregistrare video.</string>
-    <string name="thermal_dialer_desc">Reglare ușoară pentru apeluri vocale, cu căldură și consum reduse.</string>
-    <string name="thermal_gaming_desc">Performanță susținută pentru jocuri, permițând temperaturi mai ridicate.</string>
-    <string name="thermal_streaming_desc">Reglare echilibrată pentru sesiuni lungi de streaming video și muzică.</string>
-    <string name="thermal_search_hint">Caută aplicații</string>
-    <string name="thermal_search_hint_short">Caută\u2026</string>
-    <string name="thermal_profile_footer">Profilul selectat este aplicat automat în timp ce aplicația este utilizată.</string>
 
 </resources>

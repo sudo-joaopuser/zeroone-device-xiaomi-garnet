@@ -9,15 +9,6 @@
     <string name="tile_on">Вкл.</string>
     <string name="tile_off">Выкл.</string>
 
-    <string name="thermal_title">Профили производительности</string>
-    <string name="thermal_summary">Настройка профилей производительности для каждого приложения</string>
-    <string name="thermal_default">Без оптимизации</string>
-    <string name="thermal_benchmark">Производительность</string>
-    <string name="thermal_browser">Браузер</string>
-    <string name="thermal_camera">Камера</string>
-    <string name="thermal_dialer">Телефон</string>
-    <string name="thermal_gaming">Игры</string>
-    <string name="thermal_streaming">Стриминг</string>
 
     <string name="clear_speaker_title">Очистка динамика</string>
    <string name="clear_speaker_summary">Воспроизвести 30-секундный звук для очистки динамика</string>
@@ -137,15 +128,5 @@
 
     <string name="others_group_title">Другое</string>
 
-    <string name="thermal_default_desc">Стандартное поведение системы, без термальной настройки для каждого приложения.</string>
-    <string name="thermal_benchmark_desc">Максимальная производительность с ослабленными температурными ограничениями. Устройство может нагреваться.</string>
-    <string name="thermal_browser_desc">Сбалансированная настройка для веб-сёрфинга и чтения.</string>
-    <string name="thermal_camera_desc">Настроено для фотосъёмки и записи видео.</string>
-    <string name="thermal_dialer_desc">Лёгкая настройка для голосовых вызовов, с низким нагревом и энергопотреблением.</string>
-    <string name="thermal_gaming_desc">Стабильная производительность для игр, допускаются более высокие температуры.</string>
-    <string name="thermal_streaming_desc">Сбалансированная настройка для длительных сессий потокового видео и музыки.</string>
-    <string name="thermal_search_hint">Поиск приложений</string>
-    <string name="thermal_search_hint_short">Поиск\u2026</string>
-    <string name="thermal_profile_footer">Выбранный профиль применяется автоматически, пока приложение используется.</string>
 
 </resources>

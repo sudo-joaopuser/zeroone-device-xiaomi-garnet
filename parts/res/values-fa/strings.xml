@@ -26,15 +26,6 @@
     <string name="tile_off">خاموش</string>
 
     <!-- Thermal profiles -->
-    <string name="thermal_title">پروفایل‌های حرارتی</string>
-    <string name="thermal_summary">پروفایل‌های حرارتی هر برنامه را برای عملکرد بهینه تنظیم کنید</string>
-    <string name="thermal_default">بدون بهینه‌سازی</string>
-    <string name="thermal_benchmark">عملکرد</string>
-    <string name="thermal_browser">مرورگر</string>
-    <string name="thermal_camera">دوربین</string>
-    <string name="thermal_dialer">تلفن</string>
-    <string name="thermal_gaming">بازی</string>
-    <string name="thermal_streaming">پخش جریانی</string>
 
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">تمیز کردن بلندگو</string>
@@ -160,15 +151,5 @@
 
     <string name="others_group_title">سایر موارد</string>
 
-    <string name="thermal_default_desc">رفتار پیش‌فرض سیستم، بدون تنظیم حرارتی برای هر برنامه.</string>
-    <string name="thermal_benchmark_desc">حداکثر کارایی با محدودیت‌های حرارتی کمتر. ممکن است دستگاه داغ شود.</string>
-    <string name="thermal_browser_desc">تنظیم متعادل برای مرور وب و مطالعه.</string>
-    <string name="thermal_camera_desc">تنظیم‌شده برای گرفتن عکس و ضبط ویدیو.</string>
-    <string name="thermal_dialer_desc">تنظیم سبک برای تماس‌های صوتی، با حرارت و مصرف پایین.</string>
-    <string name="thermal_gaming_desc">کارایی پایدار برای بازی‌ها، با امکان دمای بالاتر.</string>
-    <string name="thermal_streaming_desc">تنظیم متعادل برای جلسات طولانی پخش ویدیو و موسیقی.</string>
-    <string name="thermal_search_hint">جستجوی برنامه‌ها</string>
-    <string name="thermal_search_hint_short">جستجو\u2026</string>
-    <string name="thermal_profile_footer">نمایه انتخاب‌شده هنگام استفاده از برنامه به‌طور خودکار اعمال می‌شود.</string>
 
 </resources>

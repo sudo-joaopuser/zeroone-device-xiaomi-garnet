@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "device": "garnet",
+  "thermal": {
+    "scenario_node": "/sys/devices/virtual/thermal/thermal_message/sconfig",
+    "scenarios": {
+      "normal": 0,
+      "normal_plus": 30,
+      "no_limits": 10,
+      "navigation": 19,
+      "video": 21,
+      "videochat": 4,
+      "camera": 12,
+      "game": 9,
+      "strict_game": 20,
+      "heavy_game": 23
+    },
+    "skin_zone": "quiet_therm",
+    "board_temp_node": "/sys/devices/virtual/thermal/thermal_message/board_sensor_temp",
+    "virtual_skin": {
+      "compensation_mc": 2200,
+      "weights": {
+        "quiet_therm": 440,
+        "pa_therm0": -87,
+        "pa_therm1": 49,
+        "wifi_therm": -35,
+        "cpu_therm": 263,
+        "battery": 200,
+        "charger_therm0": 88
+      }
+    }
+  },
+  "storage": {
+    "block": "sda"
+  },
+  "touch": {
+    "sysfs_dir": "/sys/class/touch/touch_dev"
+  }
+}

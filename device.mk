@@ -481,6 +481,10 @@ $(call inherit-product, vendor/xiaomi/garnet/garnet-vendor.mk)
 # ZeroEngine: the app and its init script
 $(call inherit-product-if-exists, packages/apps/ZeroEngine/zeroengine.mk)
 
+# ZeroEngine's device config
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/zeroengine/device.json:$(TARGET_COPY_OUT_PRODUCT)/etc/zeroengine/device.json
+
 # ZeroEngine opens apps in floating windows over games. The WM shell only sets up freeform
 # windows when freeform support is on at boot.
 PRODUCT_COPY_FILES += \

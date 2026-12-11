@@ -26,15 +26,6 @@
     <string name="tile_off">Tắt</string>
 
     <!-- Thermal profiles -->
-    <string name="thermal_title">Hồ sơ nhiệt</string>
-    <string name="thermal_summary">Điều chỉnh hồ sơ nhiệt cho từng ứng dụng để đạt hiệu suất tối ưu</string>
-    <string name="thermal_default">Không tối ưu hóa</string>
-    <string name="thermal_benchmark">Hiệu suất</string>
-    <string name="thermal_browser">Trình duyệt</string>
-    <string name="thermal_camera">Máy ảnh</string>
-    <string name="thermal_dialer">Trình quay số</string>
-    <string name="thermal_gaming">Chơi game</string>
-    <string name="thermal_streaming">Phát trực tuyến</string>
 
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Làm sạch loa</string>
@@ -160,15 +151,5 @@
 
     <string name="others_group_title">Khác</string>
 
-    <string name="thermal_default_desc">Hành vi mặc định của hệ thống, không điều chỉnh nhiệt cho từng ứng dụng.</string>
-    <string name="thermal_benchmark_desc">Hiệu năng tối đa với giới hạn nhiệt được nới lỏng. Thiết bị có thể nóng lên.</string>
-    <string name="thermal_browser_desc">Điều chỉnh cân bằng để duyệt web và đọc.</string>
-    <string name="thermal_camera_desc">Được điều chỉnh để chụp ảnh và quay video.</string>
-    <string name="thermal_dialer_desc">Điều chỉnh nhẹ cho cuộc gọi thoại, ít nóng và ít tốn pin.</string>
-    <string name="thermal_gaming_desc">Hiệu năng bền bỉ cho trò chơi, cho phép nhiệt độ cao hơn.</string>
-    <string name="thermal_streaming_desc">Điều chỉnh cân bằng cho các phiên phát video và nhạc dài.</string>
-    <string name="thermal_search_hint">Tìm kiếm ứng dụng</string>
-    <string name="thermal_search_hint_short">Tìm kiếm\u2026</string>
-    <string name="thermal_profile_footer">Hồ sơ đã chọn được áp dụng tự động khi ứng dụng đang được sử dụng.</string>
 
 </resources>

@@ -26,15 +26,6 @@
     <string name="tile_off">Izklopljeno</string>
 
     <!-- Thermal profiles -->
-    <string name="thermal_title">Toplotni profili</string>
-    <string name="thermal_summary">Prilagodite toplotne profile za posamezne aplikacije za optimalno delovanje</string>
-    <string name="thermal_default">Brez optimizacije</string>
-    <string name="thermal_benchmark">Zmogljivost</string>
-    <string name="thermal_browser">Brskalnik</string>
-    <string name="thermal_camera">Kamera</string>
-    <string name="thermal_dialer">Klicalnik</string>
-    <string name="thermal_gaming">Igre</string>
-    <string name="thermal_streaming">Pretakanje</string>
 
     <!-- Clear Speaker -->
    <string name="clear_speaker_title">Počisti zvočnik</string>
@@ -160,15 +151,5 @@
 
     <string name="others_group_title">Drugo</string>
 
-    <string name="thermal_default_desc">Privzeto vedenje sistema, brez toplotnega prilagajanja za vsako aplikacijo.</string>
-    <string name="thermal_benchmark_desc">Največja zmogljivost s sproščenimi toplotnimi omejitvami. Naprava se lahko segreje.</string>
-    <string name="thermal_browser_desc">Uravnoteženo prilagajanje za brskanje po spletu in branje.</string>
-    <string name="thermal_camera_desc">Prilagojeno za fotografiranje in snemanje videoposnetkov.</string>
-    <string name="thermal_dialer_desc">Lahko prilagajanje za glasovne klice, z nizko toploto in porabo.</string>
-    <string name="thermal_gaming_desc">Trajna zmogljivost za igre, z dovoljenimi višjimi temperaturami.</string>
-    <string name="thermal_streaming_desc">Uravnoteženo prilagajanje za dolge seje pretakanja videa in glasbe.</string>
-    <string name="thermal_search_hint">Iskanje aplikacij</string>
-    <string name="thermal_search_hint_short">Iskanje\u2026</string>
-    <string name="thermal_profile_footer">Izbrani profil se samodejno uporabi, ko je aplikacija v uporabi.</string>
 
 </resources>

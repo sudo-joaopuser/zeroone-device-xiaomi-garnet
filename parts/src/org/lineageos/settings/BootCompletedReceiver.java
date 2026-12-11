@@ -32,8 +32,6 @@ import android.util.Log;
 import android.view.Display;
 import android.view.Display.HdrCapabilities;
 
-import org.lineageos.settings.thermal.ThermalUtils;
-
 public class BootCompletedReceiver extends BroadcastReceiver {
     private static final boolean DEBUG = false;
     private static final String TAG = "XiaomiParts";
@@ -52,7 +50,6 @@ public class BootCompletedReceiver extends BroadcastReceiver {
     }
 
     private static void onLockedBootCompleted(Context context) {
-            ThermalUtils.startService(context);
             overrideHdrTypes(context);
     }
 
