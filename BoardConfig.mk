@@ -67,6 +67,7 @@ TARGET_FS_CONFIG_GEN := $(DEVICE_PATH)/configs/config.fs
 
 # Hardware
 BOARD_USES_QCOM_HARDWARE := true
+-include packages/apps/ZeroEngine/BoardConfig.mk
 
 # HIDL
 DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix.xml
