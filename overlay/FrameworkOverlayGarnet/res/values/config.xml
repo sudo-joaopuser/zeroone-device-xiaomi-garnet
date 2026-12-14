@@ -835,4 +835,7 @@
 
     <!-- PowerOffAlarmService -->
     <bool name="config_powerOffAlarmEnabled">true</bool>
+
+    <!-- Boost Framework: send framework hints to QTI PerfD -->
+    <bool name="config_supportsBoostFramework">true</bool>
 </resources>
